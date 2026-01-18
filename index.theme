@@ -1,0 +1,19 @@
+[Icon Theme]
+Name=Material-3-icons
+Comment=Material 3 inspired icon theme for Nautilus (GTK4)
+Inherits=Adwaita
+Directories=scalable/places,scalable/mimetypes
+
+[scalable/places]
+Size=16
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=Places
+
+[scalable/mimetypes]
+Size=16
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=MimeTypes
